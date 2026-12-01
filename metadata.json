@@ -1,0 +1,6 @@
+{
+  "name": "BarCodeX",
+  "description": "Smart Barcode & QR Code Generator and Management System with expiring public links, analytics, and multi-format export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
